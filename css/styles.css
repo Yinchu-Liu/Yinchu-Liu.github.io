@@ -901,6 +901,20 @@ nav {
     margin: 0 auto;
 }
 
+#clustrmaps-widget {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#clustrmaps-widget iframe,
+#clustrmaps-widget canvas {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
 .map-caption {
     margin-top: 15px;
     color: var(--text-light);
