@@ -901,18 +901,16 @@ nav {
     margin: 0 auto;
 }
 
-#clustrmaps-widget {
+.mmvst_outer {
     width: 100%;
     max-width: 800px;
-    margin: 0 auto;
+    margin: 30px auto !important;
     text-align: center;
 }
 
-#clustrmaps-widget iframe,
-#clustrmaps-widget canvas {
-    display: block;
-    margin: 0 auto;
-    max-width: 100%;
+.mmvst_outer .mmvst_inner,
+.mmvst_outer .mmvst_globe {
+    margin: 0 auto !important;
 }
 
 .map-caption {
