@@ -361,36 +361,11 @@
         <div class="container">
             <h2 class="section-title">Visitors</h2>
             <div class="visitor-map-container">
-                <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=9-YTpvQDtKmUc1vVbDWb8XMBfB4i4wuG0x40miRVdHQ"></script>
-                <script>
-                (function () {
-                    var c = document.querySelector('.visitor-map-container');
-                    if (!c || !('IntersectionObserver' in window)) return;
-                    var io = new IntersectionObserver(function (entries) {
-                        if (!entries[0].isIntersecting) return;
-                        io.disconnect();
-                        window.dispatchEvent(new Event('load'));
-                        window.dispatchEvent(new Event('scroll'));
-                        setTimeout(function () {
-                            var inner = document.querySelector('.mmvst_inner');
-                            if (!inner || inner.offsetHeight === 0) {
-                                var broken = document.querySelector('.mmvst_outer');
-                                if (broken) broken.remove();
-                                if (!c.querySelector('.mmvst-fallback')) {
-                                    c.insertAdjacentHTML('afterbegin',
-                                        '<a class="mmvst-fallback" href="https://mapmyvisitors.com/web/1c1lc" target="_blank" title="Visitor map">' +
-                                        '<img src="https://mapmyvisitors.com/map.png?d=9-YTpvQDtKmUc1vVbDWb8XMBfB4i4wuG0x40miRVdHQ&w=1200" width="1200" height="611" alt="Map of recent visitors" style="max-width:100%;height:auto;border-radius:8px;box-shadow:0 5px 15px rgba(0,0,0,0.1);display:block;margin:0 auto 20px;"></a>');
-                                }
-                            }
-                        }, 2500);
-                    });
-                    io.observe(c);
-                })();
-                </script>
-                <a class="all-visitors-link" href="https://mapmyvisitors.com/web/1c1lc" target="_blank">
+                <script type="text/javascript" id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=9-YTpvQDtKmUc1vVbDWb8XMBfB4i4wuG0x40miRVdHQ"></script>
+                <a class="all-visitors-link" href="https://mapmyvisitors.com/web/1c1lc" target="_blank" rel="noopener noreferrer">
                     <span class="btn-visitor-dashboard"><i class="fas fa-globe"></i> View visitor analytics</span>
                 </a>
-                <p class="map-caption">Real-time visitor analytics powered by MapMyVisitors</p>
+                <p class="map-caption">Rotating globe shows visitor locations by IP address</p>
             </div>
         </div>
     </section>

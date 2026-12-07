@@ -869,48 +869,18 @@ nav {
     font-size: 1.1rem;
 }
 
-#clustrmaps-globe-container {
-    width: 100%;
-    max-width: 800px;
-    margin: 30px auto;
-    min-height: 400px;
-    position: relative;
-    background-color: transparent;
-    text-align: center;
-    display: block;
-}
-
-#clustrmaps-globe-container iframe,
-#clustrmaps-globe-container canvas,
-#clustrmaps-globe-container > div,
-#clustrmaps-globe-container object,
-#clustrmaps-globe-container embed {
-    width: 100% !important;
-    max-width: 800px !important;
-    height: 400px !important;
-    min-height: 400px !important;
-    border-radius: var(--border-radius);
-    box-shadow: var(--shadow);
-    border: none;
-    display: block !important;
-    margin: 0 auto;
-}
-
-.globe-container {
-    width: 100%;
-    margin: 0 auto;
-}
-
 .mmvst_outer {
     width: 100%;
     max-width: 800px;
     margin: 30px auto !important;
     text-align: center;
+    min-height: 320px;
 }
 
 .mmvst_outer .mmvst_inner,
 .mmvst_outer .mmvst_globe {
     margin: 0 auto !important;
+    display: block !important;
 }
 
 .map-caption {

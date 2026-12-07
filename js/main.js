@@ -189,5 +189,4 @@ style.textContent = `
 `;
 document.head.appendChild(style);
 
-// ClustrMaps script is loaded at the end of body tag
-// It will automatically render the globe
+// MapMyVisitors rotating globe is embedded in the Visitors section
