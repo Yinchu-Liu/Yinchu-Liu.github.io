@@ -369,6 +369,8 @@
                     var io = new IntersectionObserver(function (entries) {
                         if (!entries[0].isIntersecting) return;
                         io.disconnect();
+                        window.dispatchEvent(new Event('load'));
+                        window.dispatchEvent(new Event('scroll'));
                         setTimeout(function () {
                             var inner = document.querySelector('.mmvst_inner');
                             if (!inner || inner.offsetHeight === 0) {
