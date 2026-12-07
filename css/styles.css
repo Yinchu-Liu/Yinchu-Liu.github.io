@@ -901,16 +901,9 @@ nav {
     margin: 0 auto;
 }
 
-.mmvst_outer {
-    width: 100%;
-    max-width: 800px;
-    margin: 30px auto !important;
-    text-align: center;
-}
-
-.mmvst_outer .mmvst_inner,
-.mmvst_outer .mmvst_globe {
-    margin: 0 auto !important;
+.visitor-map-container img {
+    display: block;
+    margin: 0 auto;
 }
 
 .map-caption {
