@@ -870,16 +870,20 @@ nav {
 }
 
 .mmvst_outer {
-    width: 100%;
-    max-width: 800px;
-    margin: 30px auto !important;
+    width: 260px !important;
+    max-width: 260px !important;
+    margin: 10px auto 20px !important;
     text-align: center;
-    min-height: 320px;
+    min-height: 260px;
+    display: block !important;
 }
 
 .mmvst_outer .mmvst_inner,
-.mmvst_outer .mmvst_globe {
-    margin: 0 auto !important;
+.mmvst_outer .mmvst_inner_shadow,
+.mmvst_outer .mmvst_globe,
+.mmvst_outer .mmvst_map {
+    margin-left: auto !important;
+    margin-right: auto !important;
     display: block !important;
 }
 
